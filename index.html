@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bhaktee Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f0f0f;color:white;scroll-behavior:smooth;}
+
+/* HEADER */
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 60px;background:#111;position:sticky;top:0;z-index:1000;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+.logo{color:#a855f7;font-weight:800;font-size:1.6rem;}
+nav a{
+margin:0 12px;text-decoration:none;color:white;font-weight:500;transition:0.3s;
+}
+nav a:hover{color:#a855f7;}
+.btn{
+background:#a855f7;padding:10px 20px;border-radius:25px;color:white;text-decoration:none;
+transition:0.3s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 15px #a855f7;}
+
+/* HERO */
+.hero{text-align:center;padding:80px 20px;opacity:0;transform:translateY(50px);transition:1s ease;}
+.hero.show{opacity:1;transform:translateY(0);}
+.hero img{
+width:150px;border-radius:50%;margin-bottom:15px;
+box-shadow:0 0 25px #a855f7;transition:0.5s;
+}
+.hero img:hover{transform:scale(1.1);box-shadow:0 0 40px #f472b6;}
+.hero h1{font-size:2.4rem;margin-bottom:10px;}
+.hero p{color:#ccc;font-size:1.2rem;margin-bottom:15px;}
+
+/* TYPEWRITER */
+.typewriter-text{color:#a855f7; font-weight:600;}
+
+/* SECTION */
+.section{padding:60px 10%;opacity:0;transform:translateY(50px);transition:1s ease;}
+.section.show{opacity:1;transform:translateY(0);}
+h2{color:#a855f7;margin-bottom:25px;font-size:2rem;}
+
+/* ABOUT */
+.about p{margin-bottom:15px;color:#ccc;line-height:1.7;font-size:1.05rem;}
+.highlight{color:#f472b6;font-weight:600;}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+
+/* CARD */
+.card{background:rgba(26,26,46,0.8);padding:20px;border-radius:15px;backdrop-filter:blur(10px);transition:0.3s;}
+.card:hover{transform:translateY(-5px);box-shadow:0 0 20px #a855f7;}
+
+/* PROJECT */
+.project{background:rgba(26,26,46,0.8);padding:20px;border-radius:15px;margin-bottom:20px;backdrop-filter:blur(10px);transition:0.3s;}
+.project:hover{transform:translateY(-5px);box-shadow:0 0 20px #a855f7;}
+.project ul{margin-left:20px;margin-top:10px;}
+.project a{color:#a855f7;text-decoration:none;transition:0.3s;}
+.project a:hover{text-decoration:underline;}
+
+/* CERTIFICATIONS */
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.cert-card{background:rgba(26,26,46,0.8);padding:20px;border-radius:15px;border-left:4px solid #a855f7;backdrop-filter:blur(10px);transition:0.3s;}
+.cert-card:hover{transform:translateY(-5px);box-shadow:0 0 20px #a855f7;}
+.cert-card h3{color:#a855f7;margin-bottom:10px;}
+.cert-card ul{margin-left:18px;color:#ccc;}
+
+/* SOCIAL BUTTONS */
+.socials a{
+margin:5px; padding:10px 20px; background:#a855f7; border-radius:25px; color:white; text-decoration:none; display:inline-block;
+transition:0.3s;
+}
+.socials a:hover{transform:translateY(-3px);box-shadow:0 0 15px #a855f7;}
+
+/* MOBILE */
+@media(max-width:768px){
+header{flex-direction:column;gap:10px;}
+.hero img{width:120px;}
+.grid, .cert-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Bhaktee ✨</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#internship">Internship</a>
+<a href="#contact">Connect</a>
+</nav>
+<a href="DOC-20260314-WA0028^.pdf" download class="btn">📄 Download Resume</a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+<img src="phoooo.jpg" alt="Profile Picture">
+<h1>Bhaktee Avinash Kalekar</h1>
+<p class="typewriter-text" id="typewriter"></p>
+<a href="DOC-20260314-WA0028^.pdf" download class="btn">📄 Download Resume</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>About Me</h2>
+<div class="about">
+<p>👋 Hi! I am <span class="highlight">Bhaktee Avinash Kalekar</span>, a passionate Computer Engineering student.</p>
+<p>🎓 Diploma from <span class="highlight">Marathwada Mitra Mandal Polytechnic</span> with <span class="highlight">91.09%</span>.</p>
+<p>💻 Currently pursuing Direct Second Year Engineering at <span class="highlight">PCET's NMIET, Talegaon</span>, with <span class="highlight">9.14 SGPA</span>.</p>
+<p>🌐 I love <span class="highlight">Web Development</span>, building modern websites, and solving problems using <span class="highlight">Data Structures & Algorithms</span>.</p>
+<p>🚀 <b>Goal:</b> To become a skilled Software Engineer and work on impactful real-world projects.</p>
+<p>🎯 Always learning, exploring new technologies, and creating fun, interactive web experiences! 💡</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+<h2>Tech Stack</h2>
+<div class="grid">
+<div class="card"><b>Frontend:</b> HTML, CSS, JavaScript</div>
+<div class="card"><b>Programming:</b> Java, Python</div>
+<div class="card"><b>Core:</b> Data Structures & Algorithms</div>
+<div class="card"><b>Domain:</b> Web Development</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Projects</h2>
+<div class="project">
+<h3>🌾 AgriGo – Smart Agriculture System</h3>
+<p>A web application to assist farmers with crop suggestions, irrigation, and market prices.</p>
+<ul>
+<li>🌱 Crop suggestion based on land & city</li>
+<li>💧 Soil irrigation guidance</li>
+<li>💰 Market price tracking</li>
+<li>🔔 Notifications & dark mode</li>
+</ul>
+<p><b>Tech:</b> HTML, CSS, JavaScript</p>
+<a href="#">🔗 View Project</a>
+</div>
+
+<div class="project">
+<h3>📊 Graphify – Graph Visualization System</h3>
+<p>Graph-based system showing social networks, shortest path, and web linking.</p>
+<ul>
+<li>👥 Social network graph</li>
+<li>🛣️ Dijkstra shortest path</li>
+<li>🌐 Web page linking graph</li>
+</ul>
+<p><b>Tech:</b> JavaScript, DSA</p>
+<a href="https://bhaktee-kalekar.github.io/graphify-project/">🔗 View Project</a>
+</div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship" class="section">
+<h2>Internship</h2>
+<div class="card">
+<h3>💼 Web Development Intern</h3>
+<p><b>Company:</b> Majavira Technology, Akurdi</p>
+<p>Completed internship in Web Development where I worked on building a <span class="highlight">Dental Hospital Website</span>.</p>
+<p><b>Work Done:</b></p>
+<ul>
+<li>🖥️ Designed and developed multiple pages (Home, About, Appointment, etc.)</li>
+<li>🎨 Created clean and user-friendly UI</li>
+<li>🧭 Implemented structured navigation and layout</li>
+</ul>
+<p><b>Achievement:</b> Successfully received Internship Completion Certificate</p>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+<h2>Certifications & Activities</h2>
+<div class="cert-grid">
+<div class="cert-card">
+<h3>Infosys Certifications</h3>
+<ul>
+<li>✅ Completed 10+ courses</li>
+<li>🌐 Web Development & Programming</li>
+</ul>
+</div>
+
+<div class="cert-card">
+<h3>IBM Certifications</h3>
+<ul>
+<li>✅ Completed 5+ courses</li>
+<li>💻 Technology & Development</li>
+</ul>
+</div>
+
+<div class="cert-card">
+<h3>Hackathons</h3>
+<ul>
+<li>🏆 Participated in 5+ hackathons</li>
+<li>💡 Hands-on project experience</li>
+</ul>
+</div>
+
+<div class="cert-card">
+<h3>Technical Events</h3>
+<ul>
+<li>🖊️ Participated in coding competitions</li>
+<li>⚡ Improved technical skills</li>
+</ul>
+</div>
+
+<div class="cert-card">
+<h3>Non-Technical Events</h3>
+<ul>
+<li>🎭 Active in cultural events</li>
+<li>🤝 Improved teamwork & communication</li>
+</ul>
+</div>
+
+<div class="cert-card">
+<h3>Volunteering</h3>
+<ul>
+<li>🤲 Worked as volunteer in events</li>
+<li>📝 Helped in organizing activities</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Connect</h2>
+<div class="socials">
+<a href="https://github.com/Bhaktee-kalekar" target="_blank">🐱 GitHub</a>
+<a href="https://www.linkedin.com/in/bhaktee-kalekar-48a208280" target="_blank">💼 LinkedIn</a>
+<a href="https://www.instagram.com/itz_lunarique.23" target="_blank">📸 Instagram</a>
+<a href="mailto:bhakteekalekar4@gmail.com">✉️ Email</a>
+<a href="DOC-20260314-WA0028^.pdf" download>📄 Resume</a>
+</div>
+</section>
+
+<script>
+// TYPEWRITER EFFECT
+const text = ["Web Developer", "DSA Enthusiast", "Learner"];
+let i = 0;
+let j = 0;
+let currentText = "";
+let isDeleting = false;
+const speed = 120;
+const typewriter = document.getElementById("typewriter");
+
+function type() {
+  if (i >= text.length) i = 0;
+  let fullText = text[i];
+  if (isDeleting) {
+    currentText = fullText.substring(0, currentText.length - 1);
+  } else {
+    currentText = fullText.substring(0, currentText.length + 1);
+  }
+  typewriter.textContent = currentText;
+  if (!isDeleting && currentText === fullText) {
+    setTimeout(() => { isDeleting = true; type(); }, 1000);
+  } else if (isDeleting && currentText === "") {
+    isDeleting = false;
+    i++;
+    type();
+  } else {
+    setTimeout(type, isDeleting ? speed / 2 : speed);
+  }
+}
+type();
+
+// SCROLL FADE-IN
+const sections = document.querySelectorAll(".section, .hero");
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+},{threshold:0.2});
+
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
